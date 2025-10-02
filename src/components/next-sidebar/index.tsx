@@ -40,18 +40,32 @@ function NextSidebar() {
             ReactJs va NextJs
           </Link>
           <Link
-            href="/nextpage/routing"
+            href="/nextpage/csr"
             className="hover:text-blue-400"
             onClick={() => setOpen(false)}
           >
-            Routing
+            CSR
           </Link>
           <Link
-            href="/nextpage/api"
+            href="/nextpage/ssr"
             className="hover:text-blue-400"
             onClick={() => setOpen(false)}
           >
-            API
+            SSR
+          </Link>
+          <Link
+            href="/nextpage/ssg"
+            className="hover:text-blue-400"
+            onClick={() => setOpen(false)}
+          >
+            SSG
+          </Link>
+          <Link
+            href="/nextpage/isr"
+            className="hover:text-blue-400"
+            onClick={() => setOpen(false)}
+          >
+            ISR
           </Link>
         </nav>
       </aside>
