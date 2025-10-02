@@ -10,7 +10,7 @@ const Navbar = () => {
     <nav className="bg-gray-900 text-white py-4 shadow-md">
       <div className="container mx-auto flex items-center justify-between px-4">
         {/* Logo */}
-        <div className="text-2xl font-bold">
+        <div className="text-4xl font-bold">
           <Link href="/">Next.js</Link>
         </div>
 

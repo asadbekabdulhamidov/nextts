@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 function Footer() {
   return (
-    <div className="bg-gray-900 text-white py-6 mt-10">
+    <div className="bg-gray-900 text-white py-6 ">
       <div className="container mx-auto flex flex-col md:flex-row items-center justify-between px-4">
         {/* Logo yoki nom */}
         <div className="text-xl font-bold mb-4 md:mb-0">
