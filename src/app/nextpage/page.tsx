@@ -6,7 +6,7 @@ export default function NextPage() {
     <div className="h-[70vh] flex flex-col items-center justify-center bg-gray-50 px-6 text-center">
       {/* Logo */}
       <div className="mb-6">
-        <Image src={nextLogo} alt="Next.js Logo" width={200} height={200} />
+        <Image src={nextLogo} alt="Next.js Logo" width={200} height={150} />
       </div>
 
       {/* Title */}
